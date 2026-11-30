@@ -1,5 +1,9 @@
 FROM python:3.11-slim
 
 WORKDIR /app
+COPY src/ ./src/
+COPY examples/valid-batch.json ./examples/valid-batch.json
 
-CMD ["python", "-c", "print('Hello from the CSY3056 AS1 Docker scaffold. You must adapt this Dockerfile for your own Python component.')"]
+USER 10001:10001
+ENTRYPOINT ["python", "-B", "-m", "src"]
+CMD ["examples/valid-batch.json"]
