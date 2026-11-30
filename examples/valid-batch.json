@@ -1,0 +1,11 @@
+{
+  "objects": [
+    {
+      "catalogue_id": "ARC-0001",
+      "files": [
+        {"name": "scan.tif", "role": "master"},
+        {"name": "preview.jpg", "role": "access"}
+      ]
+    }
+  ]
+}
