@@ -1,6 +1,6 @@
 import pytest
 
-from src.component import process_value as validate_manifest
+from src.component import validate_manifest
 
 
 def archive_object(catalogue_id="ARC-0001", roles=("master",)):
